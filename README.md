@@ -2,24 +2,12 @@
 
 I’m Fleule and welcome to my GitHub Profile!
 
-I’m doing stuff especially in the FNF Modding Community 
+- I’m currently working on my Fleule Engine, which is in at the moment private
+- I’m currently learning Source Code, use AI currectly and a bit of programming
+- Pronouns: he/him
+- How to reach me: Discord, but not now
 
-I also learning about coding and source coding. And also learn how to use AI correctly and good.
 
-So that’s it!
+That’s it and yeah see you soon!
 
 ### Bye ✌️ 
-<!--
-**Fleule/Fleule** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
